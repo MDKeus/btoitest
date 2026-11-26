@@ -15,7 +15,7 @@ no-update-date: true
 
 +++ { "kind": "split-image" }
 
-## The TUD starterkit for open publishing with JupyterBook
+## Katalyse
 
 a quick setup for your open publishing project.
 
