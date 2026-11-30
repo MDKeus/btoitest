@@ -36,7 +36,7 @@ project:
     - https://github.com/jupyter-book/myst-plugins/releases/download/iframe-to-qr-pdf/iframe-to-qr-pdf.mjs\
     - plugins/page-last-updated.mjs
     - plugins/typst_conversion-support.mjs
-    - plugins/lightbox.mjs
+    # - plugins/lightbox.mjs
     - https://github.com/choldgraf/myst-iconify/releases/latest/download/index.mjs
 
 extends:
