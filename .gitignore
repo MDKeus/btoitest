@@ -2,6 +2,6 @@
 _build
 *.pdf
 .ipynb_checkpoints
-
+myst.yml
 .pixi/*
 !.pixi/config.toml
