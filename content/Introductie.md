@@ -1,11 +1,18 @@
-# Introductie: hoe werkt een katalysator?
-## Vraag:
+---
+title: Introductie
+---
+# Introductie: werking van een katalysator
+
+:::{hint} Centrale vraag
+:label: Q1
 Hoe kan het dat een katalysator een reactie versnelt, maar zelf niet verbruikt wordt?
-## Leerdoelen
-- Je kan de activeringsenergie (E<sub>a</sub>) en reactiewarmte (ΔE) uit een energiediagram aflezen
+:::
+
+# Leerdoelen
+- Je kan de activeringsenergie ($E_{a}$) en reactiewarmte (ΔE) uit een energiediagram aflezen
 - Je kan uitleggen hoe een katalysator een reactie versnelt aan de hand van de reactiewarmte en het reactiemechanisme
 
-## Theorie
+# Inleiding
 Je zou het misschien niet denken, maar katalysatoren zijn overal om ons heen. Want: chemische reacties zijn overal om ons heen! Als je naar school fietst, kom je bijvoorbeeld het volgende tegen: 
 -	De auto’s die langs je heen rijden zijn voorzien van een autokatalysator. Dit is een onderdeel van de uitlaat dat de omzetting van schadelijke stoffen naar niet-schadelijke stoffen versnelt, zodat de uitlaatgassen veel minder schadelijk zijn.
 -	Enzymen in je lichaam helpen je bij de omzetting van je ontbijt in energie om je spieren aan te kunnen spannen en je fiets aan te drijven.
@@ -13,12 +20,92 @@ Je zou het misschien niet denken, maar katalysatoren zijn overal om ons heen. Wa
 
 Er bestaan dus vele verschillende soorten stoffen die als katalysator werken. Wat maakt een stof dan een katalysator? Om die vraag te beantwoorden, moeten we eerst de volgende twee onderwerpen behandelen: energie van chemische reacties en reactiemechanismen.
 
-### 1.1 Energie van chemische reacties
-#### 1.1.1 Reactiewarmte (ΔE)
-
-:::{hint .dropdown open=true} Centrale vraag
-_**Q1.1.1**_ Waarom heeft een chemische reactie altijd dezelfde reactiewarmte (dE)?
+# 1.1 Energie van chemische reacties
+## 1.1.1 Reactiewarmte (ΔE)
+ 
+:::{hint .dropdown open=true} **Q1.1.1**
+Waarom heeft een chemische reactie altijd dezelfde reactiewarmte (ΔE)?
 :::
 
-Elke chemische reactie kent een vaste reactiewarmte (dE). Dit is het verschil tussen de totale chemische energie van de beginstoffen en de eindstoffen:
+Elke chemische reactie kent een vaste reactiewarmte (ΔE). Dit is het verschil tussen de totale chemische energie van de beginstoffen en de eindstoffen:
 
+:::{math}
+:label: reactiewarmte1
+\Delta E = E_{eind} - E_{begin}
+:::
+
+Omdat de totale chemische energie van een stof berekenen te ingewikkeld is, en overbodig voor de doeleinden van de middelbare school, vereenvoudigen we deze formule vaak door de **vormingswarmten** van de beginstoffen en producten te gebruiken:
+
+:::{math}
+:label: reactiewarmte2
+\Delta E = E_{vorming, eind} - E_{vorming, begin}
+:::
+
+De **vormingswarmte** is de energie die het kost om de stof uit de elementen te vormen (elementen: C, H, O, etc.). Op deze manier zien we de chemische reactie dus eigenlijk als: het afbreken van de stof tot de elementen, en het opnieuw opbouwen van het product uit die elementen. Dat is niet echt hoe een chemische reactie verloopt, maar het is makkelijk rekenen, en het geeft een antwoord dat klopt. (In [1.2 Reactiemechanismen](#reactiemechanismen) gaat het over hoe chemische reacties echt verlopen).
+
+Als deze $\Delta E < 0$, dan is de reactie **exotherm**; de reactie levert energie op.
+
+Is deze $\Delta E > 0$, dan is de reactie **endotherm**; de reactie kost energie. 
+
+Figuur 1: endotherm vs exotherm
+
+## 1.1.2 Activeringsenergie ($E_{a}$)
+Of de reactie nu exotherm of endotherm is, de reactie verloopt pas als er eerst een beetje extra energie in de reactie wordt gestopt; de **activeringsenergie $E_{a}$**. Deze energie is nodig om de beginstoffen in een zogeheten ‘geactiveerde toestand’ te krijgen. Dit wil zeggen dat de moleculen genoeg kinetische energie (warmte) hebben om effectieve botsingen met elkaar te kunnen ondergaan (botsende deeltjesmodel). 
+
+Figuur 2: standaard weergave van de verandering van de totale chemische energie tijdens een chemische reactie.
+
+Hier hebben verschillende factoren invloed op, zoals warmte. Daardoor botsen de deeltjes harder op elkaar en is er meer kans op een succesvolle botsing. Hierdoor verlaagt de $E_{a}$. Dit maakt dat de reactie makkelijker verloopt, en dus vaker per seconde plaatsvindt; de reactiesnelheid gaat omhoog. 
+
+De ΔE blijft hetzelfde. [Waarom?](#reactiewarmte2)
+
+De reactiewarmte van een chemische reactie is dus altijd hetzelfde, omdat die alleen afhankelijk is van de vormingswarmte van de begin- en eindstoffen. De activeringsenergie kan wel veranderd worden, door bijvoorbeeld warmte, wat effect heeft op de reactiesnelheid.
+
+(reactiemechanismen)=
+# 1.2 Reactiemechanismen
+
+## 1.2.1 Lewisstructuren
+
+## 1.2.2 Hoe werken chemische reacties
+ 
+:::{hint} **Q1.2.2**
+:label: Q122
+Waardoor wordt de activeringsenergie van een reactie bepaald?
+:::
+
+Als twee moleculen bij elkaar komen en hun beiden kinetische energie groot genoeg, vind er een effectieve botsing plaats (botsende deeltjesmodel). Maar wat gebeurt er precies tijdens die botsing? Bindingen worden verbroken, nieuwe bindingen worden gevormd. Het eerste levert energie op, het tweede kost energie. Ook worden sommige vrije elektronenparen bindingen, terwijl andere bindingen juist vrije elektronenparen worden. Om aan te geven welke bindingen er worden verbroken en welke er worden gevormd, maken we gebruik van **reactiemechanismen**. Dit zijn tekeningen van de Lewisstructuren van de reagerende moleculen waarin met pijlen is aangegeven hoe bindingen en vrije elektronenparen worden omgezet en zich verplaatsen. 
+
+Figuur 3: plaatjes van eenvoudige mechanismen
+
+Dit gaat bij elke succesvolle botsing op dezelfde manier; de reactie verloopt altijd volgens hetzelfde mechanisme. Er worden dus altijd dezelfde bindingen verbroken en gemaakt, wat dus steeds dezelfde hoeveelheden energie kost en oplevert (zie Binas 58, ‘Bindingsenergieën’). Hieruit volgt de activeringsenergie ($E_{a}$) van de reactie. Afhankelijk van wat voor bindingen er worden gebroken en gemaakt, en hoeveel daarvan, is de activeringsenergie dus hoog of laag.
+
+Soms zijn er voor een reactie wel meerdere mechanismen mogelijk. Dan 'kiest' de reactie het vaakst voor het meest eenvoudige mechanisme; dat is het mechanisme met de laagste activeringsenergie.
+
+# 1.3 Werking van de katalysator
+Nu komen we bij de werking van de katalysator. Laten we kijken naar een reactie tussen twee moleculen, waarbij twee moleculen ontstaan:
+
+$ O_{3} + O \rightarrow 2 O_{2} $ 
+(andere reactie)
+
+Hoe beïnvloedt een katalysator deze reactie waardoor die sneller verloopt? Dat gaat in de volgende stappen:
+
+1.	De katalysator bindt zich aan O3 en zet door die binding spanning op de bindingen tussen twee van de O’s. Aangezien O3 en de katalysator aan elkaar gebonden zijn, vormen ze samen één molecuul: O3-Cl. Dit noemen we de intermediair.
+2.	De intermediair (O3-Cl) reageert met de andere beginstof, O. Omdat de bindingen binnen O3 al onder spanning staan, kost het veel minder energie dan in de standaard reactie om de O-O binding te verbreken. Hierdoor kost de reactie minder energie.
+3.	Het product wordt gevormd en de katalysator laat los. Nu is de reactie voltooid en is de katalysator in zijn oorspronkelijke vorm teruggewonnen, klaar voor de volgende reactie. 
+
+De katalysator verlaagt dus de activeringsenergie door een ander reactiemechanisme mogelijk te maken. Dit alternatieve mechanisme verloopt dus veel makkelijker dan het standaard mechanisme. Hierdoor verloopt de reactie veel sneller. 
+
+:::{warning .dropdown} Is het nog wel dezelfde reactie als deze via een ander mechanisme verloopt?
+Ook al verloopt de reactie via een ander reactiemechanisme, en via twee reactiestappen in plaats van één, spreken we nog steeds over dezelfde chemische reactie, omdat de begin- en eindstoffen nog hetzelfde zijn. Dit is volgens de definitie van een chemische reactie van de IUPAC, de internationale organisatie voor definities binnen de scheikunde (pagina zoveel van hun boek).
+:::
+
+Figuur 4: activeringsenergie O3+O+Cl met en zonder katalysator
+
+# Afsluiting
+
+Nu kan de [centrale vraag](#Q1) beantwoord worden. Hoe zou jij die beantwoorden?
+
+Bekijk vervolgens het onderstaande antwoord en vergelijk het met jouw eigen antwoord. Als er veel verschil tussen zit, vraag aan je docent waarom.
+
+:::{warning .dropdown} Antwoord op de centrale vraag
+Test
+:::

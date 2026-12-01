@@ -6,7 +6,9 @@ project:
     #   children:
     #     - file: content/firststeps.md
     - file: content/Introductie.md
-    # - file: content/Introduction.md
+    - file: content/Toepassingen.md
+    - file: content/Biokatalyse.md
+    - file: content/Duurzaamheid.md
     # - file: content/Theory.md
     # - file: content/Methods.md
     # - file: content/Results.ipynb
