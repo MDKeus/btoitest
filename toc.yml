@@ -9,6 +9,7 @@ project:
     - file: content/Toepassingen.md
     - file: content/Biokatalyse.md
     - file: content/Duurzaamheid.md
+    - file: content/Practica.md
     # - file: content/Theory.md
     # - file: content/Methods.md
     # - file: content/Results.ipynb

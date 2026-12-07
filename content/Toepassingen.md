@@ -3,17 +3,18 @@ title: Toepassingen
 ---
 
 # Toepassingen en uitdagingen
-
+Inleidend stukje tekst, toeleidend naar centrale vraag
 :::{hint} Centrale vraag
 :name: Q2
 Hoe worden katalysatoren gebruikt om ons moderne leven mogelijk te maken?
 :::
 
 # Leerdoelen
--	Je kan uitleggen waarom katalysatoren op dit moment nodig zijn in de industrie 
+-	Je kan uitleggen waarom katalysatoren op dit moment nodig zijn voor onze manier van leven
 -	Je kan beargumenteren waarom het gebruik van een specifieke katalysator wel of geen goed idee is
+-   Je kan het verschil tussen een homogene en heterogene katalysator uitleggen en het verschil in effect op de reactiesnelheid 
 
-# Theorie
+# Inleiding
 In paragraaf 1 werd al benoemd dat katalysatoren vele toepassingen kennen. Als je je bedenkt dat katalysatoren chemische reacties drastisch versnellen, kun jij misschien zelf ook al toepassingen bedenken. Welke reacties zouden echt versneld moeten worden?
 
 Laten we eens kijken naar de voorbeelden uit paragraaf 1 en er steeds bij bedenken: waarom zou deze reactie versneld moeten worden?
@@ -36,7 +37,7 @@ Eigenlijk zien we hier dus drie categorieën katalysatoren ontstaan. Katalysator
 
 Op het onderwerp Enzymen wordt in paragraaf 3 verder op ingegaan. In deze paragraaf wordt gefocust op categorie 1 en 3.
 
-## 2.1 industriele katalyse: Haber-Bosch proces
+# 2.1 industriele katalyse: Haber-Bosch proces
 Q2.1: wat was de invloed van de uitvinding van het Haber-Bosch proces?
 
 :::{hint .dropdown open=true} **Q2.1**
@@ -64,7 +65,13 @@ Een overmaat van stikstofverbindingen is ook mogelijk en moet voorkomen worden (
 Test
 :::
 
-
+# Opdrachten
+## 2.1 industriele katalyse
+Lees [dit artikel](https://www.nemokennislink.nl/publicaties/zonder-katalysator-bestond-de-helft-van-ons-niet/) "Zonder katalysator bestond de helft van ons niet" van Sumeia Yassiri.
+1. Wat maakte de uitvinding van het Haber-Bosch proces mogelijk?
+2. Waarom is deze uitvinding nodig voor onze moderne manier van leven?
+3. Zoek op en noteer twee voordelen en twee nadelen op van het gebruik van kunstmest.
+4. Welke van jouw voor- en nadelen vind jij het zwaarste wegen? Waarom? (voor deze vraag is er geen goed of fout. Het gaat om wat jij zelf vind.)
 
 
 # Afsluiting

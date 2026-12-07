@@ -2,6 +2,11 @@
 title: Introductie
 ---
 # Introductie: werking van een katalysator
+Inleidend stukje tekst, toeleidend naar centrale vraag
+Iets doen met deze video van Sumeia Yassiri:
+:::{iframe} https://www.youtube.com/watch?v=z-xMjkBCEek
+:width: 100%
+:::
 
 :::{hint} Centrale vraag
 :label: Q1
@@ -9,8 +14,9 @@ Hoe kan het dat een katalysator een reactie versnelt, maar zelf niet verbruikt w
 :::
 
 # Leerdoelen
-- Je kan de activeringsenergie ($E_{a}$) en reactiewarmte (ΔE) uit een energiediagram aflezen
-- Je kan uitleggen hoe een katalysator een reactie versnelt aan de hand van de reactiewarmte en het reactiemechanisme
+- Je kan de activeringsenergie (E<sub>a</sub>) en reactiewarmte (ΔE) uit een energiediagram aflezen
+- Je kan de reactiewarmte van een reactie uitrekenen aan de hand van de vormingswarmten
+- Je kan uitleggen hoe een katalysator een reactie versnelt aan de hand van het reactiemechanisme
 
 # Inleiding
 Je zou het misschien niet denken, maar katalysatoren zijn overal om ons heen. Want: chemische reacties zijn overal om ons heen! Als je naar school fietst, kom je bijvoorbeeld het volgende tegen: 
@@ -41,7 +47,9 @@ Omdat de totale chemische energie van een stof berekenen te ingewikkeld is, en o
 \Delta E = E_{vorming, eind} - E_{vorming, begin}
 :::
 
-De **vormingswarmte** is de energie die het kost om de stof uit de elementen te vormen (elementen: C, H, O, etc.). Op deze manier zien we de chemische reactie dus eigenlijk als: het afbreken van de stof tot de elementen, en het opnieuw opbouwen van het product uit die elementen. Dat is niet echt hoe een chemische reactie verloopt, maar het is makkelijk rekenen, en het geeft een antwoord dat klopt. (In [1.2 Reactiemechanismen](#reactiemechanismen) gaat het over hoe chemische reacties echt verlopen).
+De **vormingswarmte** is de energie die het kost om de stof uit de elementen te vormen (elementen: C, H, O, etc.). De vormingswarmte van een aantal stoffen is te vinden in de Binastabellen 57A en 57B.
+
+(Op deze manier zien we de chemische reactie dus eigenlijk als: het afbreken van de stof tot de elementen, en het opnieuw opbouwen van het product uit die elementen. Dat is niet echt hoe een chemische reactie verloopt, maar het is makkelijk rekenen, en het geeft een antwoord dat klopt. (In [1.2 Reactiemechanismen](#reactiemechanismen) gaat het over hoe chemische reacties echt verlopen).)
 
 Als deze $\Delta E < 0$, dan is de reactie **exotherm**; de reactie levert energie op.
 
@@ -49,8 +57,8 @@ Is deze $\Delta E > 0$, dan is de reactie **endotherm**; de reactie kost energie
 
 Figuur 1: endotherm vs exotherm
 
-## 1.1.2 Activeringsenergie ($E_{a}$)
-Of de reactie nu exotherm of endotherm is, de reactie verloopt pas als er eerst een beetje extra energie in de reactie wordt gestopt; de **activeringsenergie $E_{a}$**. Deze energie is nodig om de beginstoffen in een zogeheten ‘geactiveerde toestand’ te krijgen. Dit wil zeggen dat de moleculen genoeg kinetische energie (warmte) hebben om effectieve botsingen met elkaar te kunnen ondergaan (botsende deeltjesmodel). 
+## 1.1.2 Activeringsenergie (E<sub>a</sub>)
+Of de reactie nu exotherm of endotherm is, de reactie verloopt pas als er eerst een beetje extra energie in de reactie wordt gestopt; de **activeringsenergie E<sub>a</sub>**. Deze energie is nodig om de beginstoffen in een zogeheten ‘geactiveerde toestand’ te krijgen. Dit wil zeggen dat de moleculen genoeg kinetische energie (warmte) hebben om effectieve botsingen met elkaar te kunnen ondergaan (botsende deeltjesmodel). 
 
 Figuur 2: standaard weergave van de verandering van de totale chemische energie tijdens een chemische reactie.
 
@@ -59,6 +67,32 @@ Hier hebben verschillende factoren invloed op, zoals warmte. Daardoor botsen de 
 De ΔE blijft hetzelfde. [Waarom?](#reactiewarmte2)
 
 De reactiewarmte van een chemische reactie is dus altijd hetzelfde, omdat die alleen afhankelijk is van de vormingswarmte van de begin- en eindstoffen. De activeringsenergie kan wel veranderd worden, door bijvoorbeeld warmte, wat effect heeft op de reactiesnelheid.
+
+# 1.1 Opdrachten
+Bereken de [vormingswarmte](#reactiewarmte2) van de volgende reacties in $\mathrm{J \ mol^{-1}}$ van de aangegeven stof, of in $\mathrm{J}$:
+1. $ \mathrm{4\ NH_3(g)+5\ O_2(g) \rightarrow 4\ NO(g)+6\ H_2O(g)} $
+    * Per mol $\mathrm{NH_3}$
+    * Per mol $\mathrm{O_2}$
+2. $ \mathrm{2\ C_2H_4(g)+O_2(g) \rightarrow 2\ C_2H_4O(g)} $
+    * Bij 2,0 mol $\mathrm{C_2H_4}$
+    * Bij 3,0 mol $\mathrm{C_2H_4O}$ (ethanal)
+3. $ \mathrm{2\ H_2S(g)+3\ O_2(g) \rightarrow 2\ H_2O(l)+2\ SO_2(g) } $
+    * Bij 1,0 kg $\mathrm{H_2S}$
+    * Bij 1,0 liter $\mathrm{H_2O}$
+
+Uitwerkingen \
+$\mathrm{\Delta E = E_{vorming, eind} - E_{vorming, begin}}$ schrijven als:
+$\mathrm{\Delta E = vw_{eind} - vw_{begin}}$ \
+1a. \
+$\mathrm{vw_{eind}=4\times vw_{NO}+6\times vw_{H_2O}}$ \
+$\mathrm{vw_{eind} = 4 \times 0,913 \times 10^5\ J\ mol^{-1} + 
+6 \times -2,42 \times 10^5\ J\ mol^{-1}}$ 
+$\mathrm{vw_{eind} = \times 10^5\ J\ mol^{-1}}$ 
+
+
+$\mathrm{vw_{begin}=4\times vw_{NH_3}+5\times vw_{O_2}}$ \
+$\mathrm{vw_{begin} = 4 \times -0,459\times 10^5\ J\ mol^{-1}}$ 
+
 
 (reactiemechanismen)=
 # 1.2 Reactiemechanismen
