@@ -5,9 +5,11 @@ title: Toepassingen
 # Toepassingen en uitdagingen
 Inleidend stukje tekst, toeleidend naar centrale vraag
 :::{hint} Centrale vraag
-:name: Q2
 Hoe worden katalysatoren gebruikt om ons moderne leven mogelijk te maken?
 :::
++++{raw:typst}
+#label("q2")
++++
 
 # Leerdoelen
 -	Je kan uitleggen waarom katalysatoren op dit moment nodig zijn voor onze manier van leven
@@ -61,9 +63,11 @@ N_{2} + 3H_{2} \rightarrow 2NH_{3}
 Een overmaat van stikstofverbindingen is ook mogelijk en moet voorkomen worden (zie het blokje [**Eutrofiering**](#eutrofiering)).
 
 :::{note .dropdown} Eutrofiering
-:label: eutrofiering
 Test
 :::
++++{raw:typst}
+#label("eutrofiering")
++++
 
 # Opdrachten
 ## 2.1 industriele katalyse
@@ -76,7 +80,7 @@ Lees [dit artikel](https://www.nemokennislink.nl/publicaties/zonder-katalysator-
 
 # Afsluiting
 
-Nu kan de [centrale vraag](#Q2) beantwoord worden. Hoe zou jij die beantwoorden?
+Nu kan de [centrale vraag](#q2) beantwoord worden. Hoe zou jij die beantwoorden?
 
 Bekijk vervolgens het onderstaande antwoord en vergelijk het met jouw eigen antwoord. Als er veel verschil tussen zit, vraag aan je docent waarom.
 

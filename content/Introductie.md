@@ -11,9 +11,11 @@ Beschrijving van de video. [Kijk op YouTube](https://youtu.be/z-xMjkBCEek?).
 :::
 
 :::{hint} Centrale vraag
-:label: Q1
 Hoe kan het dat een katalysator een reactie versnelt, maar zelf niet verbruikt wordt?
 :::
++++{raw:typst}
+#label("q1")
++++
 
 # Leerdoelen
 - Je kan de activeringsenergie (E<sub>a</sub>) en reactiewarmte (ΔE) uit een energiediagram aflezen
@@ -138,7 +140,7 @@ Figuur 4: activeringsenergie O3+O+Cl met en zonder katalysator
 
 # Afsluiting
 
-Nu kan de [centrale vraag](#Q1) beantwoord worden. Hoe zou jij die beantwoorden?
+Nu kan de [centrale vraag](#q1) beantwoord worden. Hoe zou jij die beantwoorden?
 
 Bekijk vervolgens het onderstaande antwoord en vergelijk het met jouw eigen antwoord. Als er veel verschil tussen zit, vraag aan je docent waarom.
 
