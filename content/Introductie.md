@@ -4,8 +4,10 @@ title: Introductie
 # Introductie: werking van een katalysator
 Inleidend stukje tekst, toeleidend naar centrale vraag
 Iets doen met deze video van Sumeia Yassiri:
-:::{iframe} https://www.youtube.com/watch?v=z-xMjkBCEek
+:::{iframe} https://www.youtube.com/embed/z-xMjkBCEek?si=oB8eEWOOnZK8AyNu
 :width: 100%
+:placeholder: ./images/SumeiaVideoThumbnailMetQR.jpeg
+Beschrijving van de video. [Kijk op YouTube](https://youtu.be/z-xMjkBCEek?).
 :::
 
 :::{hint} Centrale vraag
