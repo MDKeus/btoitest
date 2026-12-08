@@ -1,21 +1,30 @@
 ---
 title: Introductie
 ---
-# Introductie: werking van een katalysator
-Inleidend stukje tekst, toeleidend naar centrale vraag
-Iets doen met deze video van Sumeia Yassiri:
-:::{iframe} https://www.youtube.com/embed/z-xMjkBCEek?si=oB8eEWOOnZK8AyNu
-:width: 100%
-:placeholder: ./images/SumeiaVideoThumbnailMetQR.jpeg
-Beschrijving van de video. [Kijk op YouTube](https://youtu.be/z-xMjkBCEek?).
+# Introductie: het belang van katalysatoren
+
+Deze paragraaf zal voornamelijk gaan over werking van de katalysator, aan de hand van de reactiewarmte en reactiemechanismen. Als je deze onderwerpen al kent zal een groot deel van deze paragraaf dus herhaling zijn. Lees dan toch globaal de tekst en doe de opgaven om dit op te frissen. In de rest van de module wordt namelijk aangenomen dat je de informatie in deze paragraaf goed weet.
+
+:::{exercise} Startopdracht
+:label: startopdracht1
+1. Bedenk wat jij al weet van katalysatoren. Schrijf zo veel mogelijk op.
+2. Bekijk nu de onderstaande video van TU Delft onderzoeker Sumeia Yassiri. 
+3. Schrijf op wat er in de video gezegd werd wat je nog niet had bedacht.
+4. Lijkt dit je een interessant onderwerp? Waarom wel/niet?
 :::
 
+:::{iframe} https://www.youtube.com/embed/z-xMjkBCEek?
+:width: 100%
+[Kijk op YouTube](https://youtu.be/z-xMjkBCEek?).
+:::
+
+# Centrale vraag
+Dus: hoe werkt een katalysator? Je hoort wel eens: 'een katalysator versnelt een reactie, zonder deel te nemen aan de reactie'. Maar als die niet deelneemt aan de reactie, hoe kan die dan de reactie versnellen? Misschien heb je geleerd: 'een katalysator versnelt een reactie, zonder zelf verbruikt te worden'. Maar hoe is dat mogelijk? Hoe kan de katalysator een effect hebben, zonder verbruikt te worden? Dit lijkt in te gaan tegen de natuurwetten! Hoe zit dit?
+
 :::{hint} Centrale vraag
+:label: q1
 Hoe kan het dat een katalysator een reactie versnelt, maar zelf niet verbruikt wordt?
 :::
-+++{raw:typst}
-#label("q1")
-+++
 
 # Leerdoelen
 - Je kan de activeringsenergie (E<sub>a</sub>) en reactiewarmte (ΔE) uit een energiediagram aflezen

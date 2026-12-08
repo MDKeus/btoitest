@@ -26,6 +26,9 @@ Originally created by
 
 +++
 
+Katalysatoren zijn onmisbaar voor onze manier van leven. In deze module zal je kennis maken met hoe katalysatoren werken, waarom ze zo belangrijk zijn, en hoe onderzoek naar katalysatoren ons allemaal helpt.
+
+
 ## Inleiding
 Katalysatoren zijn stoffen die reacties versnellen. Zoveel is bekend. Maar hoe doen ze dat? Daar gaat dit keuzekatern over. Je zult zien het kan dat katalysatoren een reactie aanzienlijk versnellen, zonder zelf verbruikt te worden. Ook zul je leren hoe belangrijk katalysatoren zijn voor het leven op aarde, op fundamenteel niveau, en op grote schaal. Je zult ontdekken hoe katalysatoren steeds duurzamer ingezet worden, en ingezet worden voor duurzaamheid. En je zult meegenomen worden in de wereld van onderzoek naar katalysatoren. Zo vormt dit keuzekatern een breed scala aan bèta-gerelateerde onderwerpen, met als rode draad die mysterieuze soort stof, die aan het einde van dit keuzekatern voor jou geen mysterie meer zal zijn: de katalysator.
 

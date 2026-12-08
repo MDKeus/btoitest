@@ -3,13 +3,30 @@ title: Toepassingen
 ---
 
 # Toepassingen en uitdagingen
-Inleidend stukje tekst, toeleidend naar centrale vraag
+In paragraaf 1 werd al benoemd dat katalysatoren vele toepassingen kennen. Als je je bedenkt dat katalysatoren chemische reacties drastisch versnellen, kun jij misschien zelf ook al toepassingen bedenken. Welke reacties zouden echt versneld moeten worden?
+
+:::{exercise} Startopdracht
+:label: startopdracht2
+1. Bedenk toepassingen van katalysatoren
+:::
+
+(gemaakt met Claude, prompt "make a simple multiple choice quiz thing that I can put in the project files and easily call it and change the question and answers")
+```{anywidget} ../quiz.mjs
+{
+  "question": "What is 2 + 3?",
+  "options": ["4", "5", "6"],
+  "answer": 2,
+  "explanation": "2 + 3 equals 5."
+}
+```
+
+# Centrale vraag
+In deze paragraaf ga je kennis maken met alle soorten toepassingen van katalysatoren, en met één specifieke toepassing die meer dan ieder ander de geschiedenis heeft veranderd. Waar worden katalysatoren allemaal in gebruikt? Welke dagelijkse, voor ons normale dingen, worden allemaal stiekem, op de achtergrond, mogelijk gemaakt door katalysatoren?
+
 :::{hint} Centrale vraag
+:label: q1
 Hoe worden katalysatoren gebruikt om ons moderne leven mogelijk te maken?
 :::
-+++{raw:typst}
-#label("q2")
-+++
 
 # Leerdoelen
 -	Je kan uitleggen waarom katalysatoren op dit moment nodig zijn voor onze manier van leven
@@ -17,8 +34,6 @@ Hoe worden katalysatoren gebruikt om ons moderne leven mogelijk te maken?
 -   Je kan het verschil tussen een homogene en heterogene katalysator uitleggen en het verschil in effect op de reactiesnelheid 
 
 # Inleiding
-In paragraaf 1 werd al benoemd dat katalysatoren vele toepassingen kennen. Als je je bedenkt dat katalysatoren chemische reacties drastisch versnellen, kun jij misschien zelf ook al toepassingen bedenken. Welke reacties zouden echt versneld moeten worden?
-
 Laten we eens kijken naar de voorbeelden uit paragraaf 1 en er steeds bij bedenken: waarom zou deze reactie versneld moeten worden?
 -	De auto’s die langs je heen rijden zijn voorzien van een autokatalysator. Dit is een onderdeel van de uitlaat dat de omzetting van schadelijke stoffen naar niet-schadelijke stoffen versnelt, zodat de uitlaatgassen veel minder schadelijk zijn.
 
@@ -63,11 +78,9 @@ N_{2} + 3H_{2} \rightarrow 2NH_{3}
 Een overmaat van stikstofverbindingen is ook mogelijk en moet voorkomen worden (zie het blokje [**Eutrofiering**](#eutrofiering)).
 
 :::{note .dropdown} Eutrofiering
+:label: eutrofiering
 Test
 :::
-+++{raw:typst}
-#label("eutrofiering")
-+++
 
 # Opdrachten
 ## 2.1 industriele katalyse
