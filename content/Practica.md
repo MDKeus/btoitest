@@ -3,27 +3,42 @@ title: Practica
 ---
 
 # 1 Inleiding
+## Olifantentandpasta: het effect van de katalysator
+**Gestuurd practicum** \
+Waterstofperoxide, H2O2, is een stof die langzaam ontleedt tot water en zuurstof: 
+:::{math}
+:label: peroxide_ontleding
+\mathrm{H_2O_2 \rightarrow 2\ H_2O + O_2}
+:::
+
+Deze reactie kan versneld worden door het toevoegen van een katalysator. In dit practicum ga je onderzoeken hoe groot het verschil is tussen met en zonder katalysator.
+
+
 
 # 2 Toepassingen
 ## Olifantentandpasta: de fase van een katalysator
+**POE-practicum** \
 Bijpassend leerodoel:
 -   Je kan het verschil tussen een homogene en heterogene katalysator uitleggen en het verschil in effect op de reactiesnelheid 
 
-Waterstofperoxide, H2O2, is een stof die langzaam ontleedt tot water en zuurstof. Deze reactie kan versneld worden door het toevoegen van een katalysator. \
-Kaliumjodide-oplossing (KI (aq)) vs stukje en poeder bruinsteen (MnO2 (s))
+Waterstofperoxide, H<sub>2</sub>O<sub>2</sub>, is een stof die langzaam ontleedt tot water en zuurstof. Deze reactie kan versneld worden door het toevoegen van een katalysator. In dit practicum ga je onderzoeken of de fase van de katalysator een verschil maakt voor de werking. 
 
 Reacties (kan een opdracht zijn om die op te stellen, dient het leerdoel)
 
-Kaliumjodide-oplossing (KI (aq)): \
-H2O2 + I- --> H2O + IO- \
-H2O2 + IO- --> H2O + O2 + I- \
-Totaal: (I- +) 2 H2O2 --> 2H2O + O2
+Kaliumjodide-oplossing (KI (aq)):\
+$\mathrm{2\ H_2O_2 + I^- \rightarrow H_2O + IO^-}$ \
+$\mathrm{H_2O_2 + IO^- \rightarrow H_2O + O_2 + I^-}$ \
+Totaal:\
+$\mathrm{2\ H_2O_2 \rightarrow 2\ H_2O + O_2}$
 
-Bruinsteen (MnO2 (s)): \
-2H+ + MnO2 + H2O2 → Mn2+ + 2H2O + O2 \
-Mn2+ + 2H2O2 → Mn(OH)2 + 2H+ + O2 \
-Mn(OH)2 + H2O2 → MnO2 + 2H2O \
-Totaal: (MnO2 + 2H+ +) 2H2O2 --> (MnO2 + 2H+ +) 2H2O + O2
+Bruinsteen (MnO2 (s)) (volgens mij klopt deze niet):
+:::{math}
+\mathrm{2\ H^+ + MnO_2 + H_2O_2 \rightarrow Mn^{2+} + 2\ H_2O + O_2} \\
+\mathrm{Mn^{2+} + 2\ H_2O_2 \rightarrow Mn(OH)_2 + 2\ H^+ + O_2} \\
+\mathrm{Mn(OH)_2 + H_2O_2 \rightarrow MnO_2 + 2\ H_2O} \\
+Totaal:\\
+\mathrm{(MnO_2 + 2\ H^+ +)\ 2\ H_2O_2 \rightarrow (MnO_2 + 2\ H^+ +) 2\ H_2O + O_2}
+:::
 
 ### Onderzoeksvraag
 Wat is de invloed van de fase van een katalysator?
