@@ -10,21 +10,13 @@ In paragraaf 1 werd al benoemd dat katalysatoren vele toepassingen kennen. Als j
 1. Bedenk toepassingen van katalysatoren
 :::
 
-(gemaakt met Claude, prompt "make a simple multiple choice quiz thing that I can put in the project files and easily call it and change the question and answers")
-```{anywidget} ../quiz.mjs
-{
-  "question": "What is 2 + 3?",
-  "options": ["4", "5", "6"],
-  "answer": 2,
-  "explanation": "2 + 3 equals 5."
-}
-```
+
 
 # Centrale vraag
 In deze paragraaf ga je kennis maken met alle soorten toepassingen van katalysatoren, en met één specifieke toepassing die meer dan ieder ander de geschiedenis heeft veranderd. Waar worden katalysatoren allemaal in gebruikt? Welke dagelijkse, voor ons normale dingen, worden allemaal stiekem, op de achtergrond, mogelijk gemaakt door katalysatoren?
 
 :::{hint} Centrale vraag
-:label: q1
+:label: q2
 Hoe worden katalysatoren gebruikt om ons moderne leven mogelijk te maken?
 :::
 
@@ -93,7 +85,7 @@ Lees [dit artikel](https://www.nemokennislink.nl/publicaties/zonder-katalysator-
 
 # Afsluiting
 
-Nu kan de [centrale vraag](#q2) beantwoord worden. Hoe zou jij die beantwoorden?
+Nu kan de [centrale vraag](q2) beantwoord worden. Hoe zou jij die beantwoorden?
 
 Bekijk vervolgens het onderstaande antwoord en vergelijk het met jouw eigen antwoord. Als er veel verschil tussen zit, vraag aan je docent waarom.
 

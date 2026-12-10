@@ -10,6 +10,8 @@ project:
   thumbnail: style/thumbnail.jpg
   numbering: 
     title: true
+    figure: false
+    exercise: false
   # specify authors in authors.yml file
 
   # used to load /reuse materials from other repositories

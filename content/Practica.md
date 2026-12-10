@@ -5,7 +5,7 @@ title: Practica
 # 1 Inleiding
 ## Olifantentandpasta: het effect van de katalysator
 **Gestuurd practicum** \
-Waterstofperoxide, H2O2, is een stof die langzaam ontleedt tot water en zuurstof: 
+Waterstofperoxide, H₂O₂, is een stof die langzaam ontleedt tot water en zuurstof: 
 :::{math}
 :label: peroxide_ontleding
 \mathrm{H_2O_2 \rightarrow 2\ H_2O + O_2}
@@ -21,7 +21,7 @@ Deze reactie kan versneld worden door het toevoegen van een katalysator. In dit 
 Bijpassend leerodoel:
 -   Je kan het verschil tussen een homogene en heterogene katalysator uitleggen en het verschil in effect op de reactiesnelheid 
 
-Waterstofperoxide, H<sub>2</sub>O<sub>2</sub>, is een stof die langzaam ontleedt tot water en zuurstof. Deze reactie kan versneld worden door het toevoegen van een katalysator. In dit practicum ga je onderzoeken of de fase van de katalysator een verschil maakt voor de werking. 
+Waterstofperoxide, H₂O₂, is een stof die langzaam ontleedt tot water en zuurstof. Deze reactie kan versneld worden door het toevoegen van een katalysator. In dit practicum ga je onderzoeken of de fase van de katalysator een verschil maakt voor de werking. 
 
 Reacties (kan een opdracht zijn om die op te stellen, dient het leerdoel)
 

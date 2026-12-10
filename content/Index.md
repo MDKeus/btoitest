@@ -26,6 +26,10 @@ Originally created by
 
 +++
 
+:::{iframe} https://www.labxchange.org/library/items/lb:LabXchange:82d37f7a:lx_simulation:1
+:label: simulatie
+:::
+
 Katalysatoren zijn onmisbaar voor onze manier van leven. In deze module zal je kennis maken met hoe katalysatoren werken, waarom ze zo belangrijk zijn, en hoe onderzoek naar katalysatoren ons allemaal helpt.
 
 

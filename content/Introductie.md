@@ -40,6 +40,7 @@ Je zou het misschien niet denken, maar katalysatoren zijn overal om ons heen. Wa
 Er bestaan dus vele verschillende soorten stoffen die als katalysator werken. Wat maakt een stof dan een katalysator? Om die vraag te beantwoorden, moeten we eerst de volgende twee onderwerpen behandelen: energie van chemische reacties en reactiemechanismen.
 
 # 1.1 Energie van chemische reacties
+(reactiewarmte)=
 ## 1.1.1 Reactiewarmte (ΔE)
  
 :::{hint .dropdown open=true} **Q1.1.1**
@@ -50,38 +51,58 @@ Elke chemische reactie kent een vaste reactiewarmte (ΔE). Dit is het verschil t
 
 :::{math}
 :label: reactiewarmte1
-\Delta E = E_{eind} - E_{begin}
+\Delta E = E_{producten} - E_{beginstoffen}
 :::
 
 Omdat de totale chemische energie van een stof berekenen te ingewikkeld is, en overbodig voor de doeleinden van de middelbare school, vereenvoudigen we deze formule vaak door de **vormingswarmten** van de beginstoffen en producten te gebruiken:
 
 :::{math}
 :label: reactiewarmte2
-\Delta E = E_{vorming, eind} - E_{vorming, begin}
+\Delta E = E_{vorming, producten} - E_{vorming, beginstoffen}\\
+\Delta E = VW_{producten} - VW_{beginstoffen}
 :::
 
 De **vormingswarmte** is de energie die het kost om de stof uit de elementen te vormen (elementen: C, H, O, etc.). De vormingswarmte van een aantal stoffen is te vinden in de Binastabellen 57A en 57B.
 
 (Op deze manier zien we de chemische reactie dus eigenlijk als: het afbreken van de stof tot de elementen, en het opnieuw opbouwen van het product uit die elementen. Dat is niet echt hoe een chemische reactie verloopt, maar het is makkelijk rekenen, en het geeft een antwoord dat klopt. (In [1.2 Reactiemechanismen](#reactiemechanismen) gaat het over hoe chemische reacties echt verlopen).)
 
+(exotherm)=
 Als deze $\Delta E < 0$, dan is de reactie **exotherm**; de reactie levert energie op.
 
+(endotherm)=
 Is deze $\Delta E > 0$, dan is de reactie **endotherm**; de reactie kost energie. 
 
-Figuur 1: endotherm vs exotherm
+:::{figure} ..\images\endotherm_exotherm.jpg
+:label: fig_endo_exotherm
+:alt: energiediagrammen van de volledige verbranding van steenkool (links) en het Hall-Hèroult proces (industriële omzetting bauxiet tot aluminium) (rechts).
+**Figuur x:** algemeen energiediagram van een exotherme reactie (links) en een endotherme reactie (rechts). Hierin zijn A + B algemene beginstoffen en C + D algemene producten. 
+:::
 
 ## 1.1.2 Activeringsenergie (E<sub>a</sub>)
-Of de reactie nu exotherm of endotherm is, de reactie verloopt pas als er eerst een beetje extra energie in de reactie wordt gestopt; de **activeringsenergie E<sub>a</sub>**. Deze energie is nodig om de beginstoffen in een zogeheten ‘geactiveerde toestand’ te krijgen. Dit wil zeggen dat de moleculen genoeg kinetische energie (warmte) hebben om effectieve botsingen met elkaar te kunnen ondergaan (botsende deeltjesmodel). 
+:::{hint} **Q1.1.1**
+Waarom heeft een chemische reactie altijd dezelfde reactiewarmte (ΔE)?
+:::
+Of de reactie nu exotherm of endotherm is, de reactie verloopt pas als er eerst een beetje extra energie in de reactie wordt gestopt; de **activeringsenergie E<sub>a</sub>**. Deze energie is nodig om de beginstoffen in een zogeheten ‘**geactiveerde toestand**’ te krijgen. Dit wil zeggen dat de moleculen genoeg kinetische energie (warmte) hebben om effectieve botsingen met elkaar te kunnen ondergaan (botsende deeltjesmodel). 
 
 Figuur 2: standaard weergave van de verandering van de totale chemische energie tijdens een chemische reactie.
 
-Hier hebben verschillende factoren invloed op, zoals warmte. Daardoor botsen de deeltjes harder op elkaar en is er meer kans op een succesvolle botsing. Hierdoor verlaagt de $E_{a}$. Dit maakt dat de reactie makkelijker verloopt, en dus vaker per seconde plaatsvindt; de reactiesnelheid gaat omhoog. 
-
-De ΔE blijft hetzelfde. [Waarom?](#reactiewarmte2)
+Hier hebben verschillende factoren invloed op, zoals warmte. Daardoor botsen de deeltjes harder op elkaar en is er meer kans op een succesvolle botsing. Hierdoor verlaagt de E<sub>a</sub>. Dit maakt dat de reactie makkelijker verloopt, en dus vaker per seconde plaatsvindt; de reactiesnelheid gaat omhoog. De ΔE blijft hetzelfde.
 
 De reactiewarmte van een chemische reactie is dus altijd hetzelfde, omdat die alleen afhankelijk is van de vormingswarmte van de begin- en eindstoffen. De activeringsenergie kan wel veranderd worden, door bijvoorbeeld warmte, wat effect heeft op de reactiesnelheid.
 
-# 1.1 Opdrachten
+# 1.1 Opdrachten (ΔE, E<sub>a</sub>)
+:::{exercise .dropdown} 1.1.1 vragen over de reactiewarmte
+:label: ex1.1.1
+Test
+:::
+
+:::{solution .dropdown} ex1.1.1 
+Test
+:::
+
+:::{exercise} 1.1.2 vormingswarmte berekenen met Binas 57 en 58
+:class: dropdown
+:label: ex1.1.2
 Bereken de [vormingswarmte](#reactiewarmte2) van de volgende reacties in $\mathrm{J \ mol^{-1}}$ van de aangegeven stof, of in $\mathrm{J}$:
 1. $ \mathrm{4\ NH_3(g)+5\ O_2(g) \rightarrow 4\ NO(g)+6\ H_2O(g)} $
     * Per mol $\mathrm{NH_3}$
@@ -92,10 +113,14 @@ Bereken de [vormingswarmte](#reactiewarmte2) van de volgende reacties in $\mathr
 3. $ \mathrm{2\ H_2S(g)+3\ O_2(g) \rightarrow 2\ H_2O(l)+2\ SO_2(g) } $
     * Bij 1,0 kg $\mathrm{H_2S}$
     * Bij 1,0 liter $\mathrm{H_2O}$
+:::
 
-Uitwerkingen \
-$\mathrm{\Delta E = E_{vorming, eind} - E_{vorming, begin}}$ schrijven als:
-$\mathrm{\Delta E = vw_{eind} - vw_{begin}}$ \
+:::{solution} ex1.1.2
+:class: dropdown
+Gebruik maken van:
+```{embed} reactiewarmte2
+```
+
 1a. \
 $\mathrm{vw_{eind}=4\times vw_{NO}+6\times vw_{H_2O}}$ \
 $\mathrm{vw_{eind} = 4 \times 0,913 \times 10^5\ J\ mol^{-1} + 
@@ -105,10 +130,61 @@ $\mathrm{vw_{eind} = \times 10^5\ J\ mol^{-1}}$
 
 $\mathrm{vw_{begin}=4\times vw_{NH_3}+5\times vw_{O_2}}$ \
 $\mathrm{vw_{begin} = 4 \times -0,459\times 10^5\ J\ mol^{-1}}$ 
+:::
 
+:::{note} Had je het fout?
+Bekijk dan nog eens de uitleg over de [reactiewarmte](reactiewarmte).
+:::
+
+:::{exercise} 1.1.3 endotherm en exotherm onderscheiden
+:label: ex1.1.3
+:class: dropdown 
+% :open: true
+
+```{figure}
+:label: fig_endo_exotherm_ex
+![Koolstofverbranding](../images/koolstofverbranding.jpg)
+![Bauxietomzetting](../images/bauxietomzetting.jpg)
+**Figuur 1:** energiediagrammen van de volledige verbranding van steenkool (boven) en de chemische reactie van het Hall-Hèroult proces, een industrieel proces voor de omzetting van bauxiet tot aluminium (onder).
+```
+
+:::{figure}
+:label: quiz1
+```{anywidget} ../quiz.mjs
+{
+  "question": "Welke van de twee bovenstaande reacties is endotherm?",
+  "options": ["De bovenste (koolstofverbranding)", "De onderste (bauxietomzetting)"],
+  "answer": "De onderste (bauxietomzetting)",
+  "explanation": "Het energieniveau van de beginstoffen is lager dan dat van de producten; de ΔE > 0. Er is dus energie nodig voor de reactie, dus de reactie is endotherm."
+}
+```
+:::
+
+(Quizje gemaakt met Claude; prompt: "make a simple multiple choice quiz thing that I can put in the project files and easily call it and change the question and answers")
+
+:::{solution} ex1.1.3
+:class: dropdown
+Test
+:::
+
+:::{note} Had je het fout?
+Bekijk dan nog eens de uitleg over [exotherm](exotherm) en [endotherm](endotherm).
+:::
+
+[test](fout1)
+
+:::{exercise} 1.1.4 vragen over activeringsenergie
+Beredeneer of de volgende stellingen waar of niet waar zijn: 
+1. Een hogere activeringsenergie betekent een hogere reactiewarmte.
+2. De activeringsenergie geeft weer hoeveel energie het kost om de reactie te laten verlopen.
+3. De activeringsenergie is een maat van hoeveel energie de reactie afgeeft.
+4. Een hogere activeringsenergie betekent altijd dat de reactie endotherm is.
+:::
 
 (reactiemechanismen)=
 # 1.2 Reactiemechanismen
+
+
 
 ## 1.2.1 Lewisstructuren
 
@@ -123,7 +199,7 @@ Als twee moleculen bij elkaar komen en hun beiden kinetische energie groot genoe
 
 Figuur 3: plaatjes van eenvoudige mechanismen
 
-Dit gaat bij elke succesvolle botsing op dezelfde manier; de reactie verloopt altijd volgens hetzelfde mechanisme. Er worden dus altijd dezelfde bindingen verbroken en gemaakt, wat dus steeds dezelfde hoeveelheden energie kost en oplevert (zie Binas 58, ‘Bindingsenergieën’). Hieruit volgt de activeringsenergie ($E_{a}$) van de reactie. Afhankelijk van wat voor bindingen er worden gebroken en gemaakt, en hoeveel daarvan, is de activeringsenergie dus hoog of laag.
+Dit gaat bij elke succesvolle botsing op dezelfde manier; de reactie verloopt altijd volgens hetzelfde mechanisme. Er worden dus altijd dezelfde bindingen verbroken en gemaakt, wat dus steeds dezelfde hoeveelheden energie kost en oplevert (zie Binas 58, ‘Bindingsenergieën’). Hieruit volgt de activeringsenergie (E<sub>a</sub>) van de reactie. Afhankelijk van wat voor bindingen er worden gebroken en gemaakt, en hoeveel daarvan, is de activeringsenergie dus hoog of laag.
 
 Soms zijn er voor een reactie wel meerdere mechanismen mogelijk. Dan 'kiest' de reactie het vaakst voor het meest eenvoudige mechanisme; dat is het mechanisme met de laagste activeringsenergie.
 

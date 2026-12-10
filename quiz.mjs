@@ -1,59 +1,34 @@
-// Simple multiple choice quiz for MyST's {anywidget} directive.
-// You don't need to edit this file: set questions and answers in your page.
-
+// Multiple choice quiz for MyST {anywidget}. Set question/options/answer in the page.
+// "answer" can be the correct option's text (word or sentence) or its number (1 = first).
 const CSS = `
-  .quiz { border: 1px solid #8886; border-radius: 8px; padding: 1em; margin: 1em 0; }
-  .question { font-weight: 600; margin: 0 0 0.75em; }
-  button { display: block; width: 100%; text-align: left; margin: 0.4em 0;
-           padding: 0.6em 0.8em; font: inherit; color: inherit; background: transparent;
-           border: 1px solid #8888; border-radius: 6px; cursor: pointer; }
-  button:hover { background: #8882; }
-  button.correct { border-color: #2e9e4f; background: #2e9e4f33; }
-  button.wrong { border-color: #d64545; background: #d6454533; }
-  .feedback { margin: 0.75em 0 0; min-height: 1.5em; }
-`;
-
-function make(tag, className, text) {
-  const node = document.createElement(tag);
-  if (className) node.className = className;
-  if (text !== undefined) node.textContent = text;
-  return node;
-}
+.q{border:1px solid #8886;border-radius:8px;padding:1em;margin:-1em 0}
+b{display:block;margin:0 0 .75em}
+button{display:block;width:100%;text-align:left;margin:.4em 0;padding:.6em .8em;font:inherit;color:inherit;
+background:none;border:1px solid #8888;border-radius:6px;cursor:pointer}
+button:hover{background:#8882}.ok{border-color:#2e9e4f;background:#2e9e4f33}.no{border-color:#d64545;background:#d6454533}`;
+const norm = (s) => String(s).trim().toLowerCase();
+const h = (tag, text, cls) => Object.assign(document.createElement(tag), { textContent: text, className: cls || '' });
 
 function render({ model, el }) {
-  const question = model.get('question');
-  const options = model.get('options');
-  const answer = Number(model.get('answer')); // 1 = first option
-  const explanation = model.get('explanation') || '';
+  const [question, options, answer, why = ''] = ['question', 'options', 'answer', 'explanation'].map((k) => model.get(k));
+  const box = h('div', '', 'q');
+  el.append(h('style', CSS), box);
 
-  const box = make('div', 'quiz');
-  el.append(make('style', '', CSS), box);
+  const byText = Array.isArray(options) ? options.findIndex((o) => norm(o) === norm(answer)) : -1;
+  const right = byText >= 0 ? byText : Number(answer) - 1;
+  if (!question || !options?.[right]) return void (box.textContent = 'Quiz error: "answer" must match one of the "options".');
 
-  if (!question || !Array.isArray(options) || !(answer >= 1 && answer <= options.length)) {
-    box.textContent = 'Quiz setup error: check "question", "options" and "answer".';
-    return;
-  }
-
-  const feedback = make('p', 'feedback');
-  feedback.setAttribute('aria-live', 'polite');
-  box.append(make('p', 'question', question));
-
-  const buttons = options.map((option, i) => {
-    const button = make('button', '', option);
-    button.type = 'button';
-    button.addEventListener('click', () => {
-      buttons.forEach((b) => (b.className = ''));
-      const isCorrect = i + 1 === answer;
-      button.className = isCorrect ? 'correct' : 'wrong';
-      feedback.textContent = isCorrect
-        ? `✓ Correct! ${explanation}`
-        : '✗ Not quite, try again.';
-    });
-    box.append(button);
-    return button;
+  const msg = h('p');
+  box.append(h('b', question));
+  const btns = options.map((o, i) => {
+    const b = h('button', o);
+    b.onclick = () => {
+      btns.forEach((x) => (x.className = ''));
+      b.className = i === right ? 'ok' : 'no';
+      msg.textContent = i === right ? `Klopt! ${why}` : 'Onjuist, probeer opnieuw.';
+    };
+    return b;
   });
-
-  box.append(feedback);
+  box.append(...btns, msg);
 }
-
 export default { render };
