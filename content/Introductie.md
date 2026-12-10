@@ -136,36 +136,34 @@ $\mathrm{vw_{begin} = 4 \times -0,459\times 10^5\ J\ mol^{-1}}$
 Bekijk dan nog eens de uitleg over de [reactiewarmte](reactiewarmte).
 :::
 
-:::{exercise} 1.1.3 endotherm en exotherm onderscheiden
+:::::{exercise} 1.1.3 endotherm en exotherm onderscheiden
 :label: ex1.1.3
-:class: dropdown 
+% :class: dropdown 
 % :open: true
 
-```{figure}
+::::{figure}
 :label: fig_endo_exotherm_ex
 ![Koolstofverbranding](../images/koolstofverbranding.jpg)
-![Bauxietomzetting](../images/bauxietomzetting.jpg)
-**Figuur 1:** energiediagrammen van de volledige verbranding van steenkool (boven) en de chemische reactie van het Hall-Hèroult proces, een industrieel proces voor de omzetting van bauxiet tot aluminium (onder).
-```
 
-:::{figure}
+![Bauxietomzetting](../images/bauxietomzetting.jpg)
+
+**Figuur 1:** energiediagrammen van de volledige verbranding van steenkool (boven) en de chemische reactie van het Hall-Hèroult proces, een industrieel proces voor de omzetting van bauxiet tot aluminium (onder).
+::::
+
+::::{figure}
 :label: quiz1
-```{anywidget} ../quiz.mjs
+:::{anywidget} ../quiz.mjs
 {
   "question": "Welke van de twee bovenstaande reacties is endotherm?",
   "options": ["De bovenste (koolstofverbranding)", "De onderste (bauxietomzetting)"],
   "answer": "De onderste (bauxietomzetting)",
   "explanation": "Het energieniveau van de beginstoffen is lager dan dat van de producten; de ΔE > 0. Er is dus energie nodig voor de reactie, dus de reactie is endotherm."
 }
-```
 :::
+::::
+:::::
 
 (Quizje gemaakt met Claude; prompt: "make a simple multiple choice quiz thing that I can put in the project files and easily call it and change the question and answers")
-
-:::{solution} ex1.1.3
-:class: dropdown
-Test
-:::
 
 :::{note} Had je het fout?
 Bekijk dan nog eens de uitleg over [exotherm](exotherm) en [endotherm](endotherm).
@@ -174,12 +172,34 @@ Bekijk dan nog eens de uitleg over [exotherm](exotherm) en [endotherm](endotherm
 [test](fout1)
 
 :::{exercise} 1.1.4 vragen over activeringsenergie
+:label: ex1.1.4
 Beredeneer of de volgende stellingen waar of niet waar zijn: 
 1. Een hogere activeringsenergie betekent een hogere reactiewarmte.
 2. De activeringsenergie geeft weer hoeveel energie het kost om de reactie te laten verlopen.
 3. De activeringsenergie is een maat van hoeveel energie de reactie afgeeft.
 4. Een hogere activeringsenergie betekent altijd dat de reactie endotherm is.
 :::
+
+:::{solution} ex1.1.4
+:class: dropdown
+Test
+:::
+
+::::{exercise} 1.1.5 activeringsenergie in simulatie
+:label: ex1.1.5
+
+:::{figure}
+![](#simulatie1)
+
+**Simulatie 1:** effect van een katalysator op de theoretische reactie A<sub>2</sub> + B<sub>2</sub> → 2 AB.
+
+:::
+Voel je vrij om eerst even te spelen met de simulatie. Wat valt je op? Wat vraag je je af?
+Wat denk je dat de 0%-100% meter aan de rechterkant aangeeft?
+
+1. Klik op de play knop (het driehoekje). Wat gebeurt er?
+2. 
+::::
 
 (reactiemechanismen)=
 # 1.2 Reactiemechanismen
