@@ -1,5 +1,6 @@
+(1.1)=
 # Energie van chemische reacties
-(reactiewarmte)=
+(1.1.1)=
 ## 1.1.1 Reactiewarmte (ΔE)
  
 :::{hint .dropdown open=true} **Q1.1.1**
@@ -24,7 +25,7 @@ Omdat de totale chemische energie van een stof berekenen te ingewikkeld is, en o
 
 De **vormingswarmte** is de energie die het kost om de stof uit de elementen te vormen (elementen: C, H, O, etc.). De vormingswarmte van een aantal stoffen is te vinden in de Binastabellen 57A en 57B.
 
-(Op deze manier zien we de chemische reactie dus eigenlijk als: het afbreken van de stof tot de elementen, en het opnieuw opbouwen van het product uit die elementen. Dat is niet echt hoe een chemische reactie verloopt, maar het is makkelijk rekenen, en het geeft een antwoord dat klopt. (In [1.2 Reactiemechanismen](#reactiemechanismen) gaat het over hoe chemische reacties echt verlopen).)
+(Op deze manier zien we de chemische reactie dus eigenlijk als: het afbreken van de stof tot de elementen, en het opnieuw opbouwen van het product uit die elementen. Dat is niet echt hoe een chemische reactie verloopt, maar het is makkelijk rekenen, en het geeft een antwoord dat klopt. (In [1.2 Reactiemechanismen](#1.2) gaat het over hoe chemische reacties echt verlopen).)
 
 (exotherm)=
 Als deze $\Delta E < 0$, dan is de reactie **exotherm**; de reactie levert energie op.
@@ -38,6 +39,7 @@ Is deze $\Delta E > 0$, dan is de reactie **endotherm**; de reactie kost energie
 **Figuur x:** algemeen energiediagram van een exotherme reactie (links) en een endotherme reactie (rechts). Hierin zijn A + B algemene beginstoffen en C + D algemene producten. 
 :::
 
+(1.1.2)=
 ## 1.1.2 Activeringsenergie (E<sub>a</sub>)
 :::{hint} **Q1.1.2**
 :label: Q1.1.2
@@ -120,7 +122,7 @@ $\mathrm{vw_{begin} = 4 \times -0,459\times 10^5\ J\ mol^{-1}}$
 :::
 
 :::{note .dropdown} Had je het fout?
-Bekijk dan nog eens de uitleg over de [reactiewarmte](#reactiewarmte).
+Bekijk dan nog eens de uitleg over de [reactiewarmte](#1.1.1).
 :::
 
 :::::{exercise .dropdown} Onderscheid endotherm en exotherm 

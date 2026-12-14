@@ -85,7 +85,7 @@ Lees [dit artikel](https://www.nemokennislink.nl/publicaties/zonder-katalysator-
 
 # Afsluiting
 
-Nu kan de [centrale vraag](q2) beantwoord worden. Hoe zou jij die beantwoorden?
+Nu kan de [centrale vraag](#q2) beantwoord worden. Hoe zou jij die beantwoorden?
 
 Bekijk vervolgens het onderstaande antwoord en vergelijk het met jouw eigen antwoord. Als er veel verschil tussen zit, vraag aan je docent waarom.
 

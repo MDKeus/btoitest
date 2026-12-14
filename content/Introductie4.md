@@ -1,3 +1,4 @@
+(1.4)=
 # Afsluiting
 
 Nu kan de [centrale vraag](#q1) beantwoord worden. Hoe zou jij die beantwoorden?

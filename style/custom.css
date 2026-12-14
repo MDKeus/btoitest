@@ -89,3 +89,28 @@ body {
     font-weight: bold;
   }
 }
+
+/* change exercise to opdracht  */
+/* .myst-exercise-title > a {
+    font-size: 0;
+}
+
+.myst-exercise-title > a::before {
+    content: "Opdracht";
+    font-size: 1rem;
+} */
+
+/* Vertaal Solution to */
+/* details.myst-exercise .myst-exercise-title {
+    font-size: 0;
+}
+
+details.myst-exercise .myst-exercise-title::before {
+    content: "Uitwerking van ";
+    font-size: 1rem;
+} */
+
+/* Behoud de verwijzing naar de opdracht */
+/* details.myst-exercise .myst-exercise-title > span {
+    font-size: 1rem;
+} */

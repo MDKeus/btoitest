@@ -1,5 +1,6 @@
+(1.3)=
 # Werking van de katalysator
-Nu komen we bij de werking van de katalysator. Laten we kijken naar een reactie tussen twee moleculen, waarbij twee moleculen ontstaan:
+Nu komen we bij de werking van de katalysator. Laten we kijken naar een bestaande reactie als voorbeeld:
 
 $ \mathrm{2\ H_2O_2 \rightarrow 2\ H_2O + O_2}$ 
 
