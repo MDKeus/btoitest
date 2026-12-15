@@ -72,18 +72,21 @@ Teken de Lewisstructuren van de onderstaande moleculen. Raadpleeg daarbij eventu
 
 :::{exercise .dropdown} Reactiemechanismen tekenen
 :label: 1.2.2
-Teken de onderstaande mechanismen. Teken hiervoor eerst de kloppende reactie in structuurformules en teken daarin de mechanismepijlen. Maak indien nodig gebruik van de beschrijving van het mechanisme. Maak gebruik van Binas en/of andere betrouwbare bronnen voor de molecuulformules.
+Teken de onderstaande mechanismen. Teken hiervoor eerst de kloppende reactie in structuurformules en teken daarin de mechanismepijlen. Maak indien nodig gebruik van de beschrijving van het mechanisme. Maak gebruik van Binas en/of andere betrouwbare bronnen voor de molecuulformules. Maak bij de zuur-base reacties gebruik van Binas tabel 49.
 
 1. De reactie tussen vast natrium en chloorgas waarbij keukenzout ontstaat.
 2. De reactie tussen ammoniak en waterstofchloride waarbij salmiak ontstaat.
-3. 
+3. De reactie tussen azijnzuur en soda.
+4. 
 :::
 
 :::{solution .dropdown} 1.2.2
-1. $\mathrm{2\ Na\ (s)\ +\ Cl_2\ (g)\ \rightarrow 2\ NaCl\ (s)}$ \
+1. $\mathrm{2\ Na\ (s)\ +\ Cl_2\ (g)\ \rightarrow\ 2\ NaCl\ (s)}$ \
 Zoutvorming, enkele elektron van natrium naar chloor \
 Halve pijl niet uitgelegd.
-2. $\mathrm{NH_3\ (g)\ +\ HCl\ (g)\ \rightarrow NH_4Cl\ (s)}$ \
-Zuur-base reactie, H+ verplaatst naar NH3, wordt NH4+.
-3. 
+2. $\mathrm{NH_3\ (g)\ +\ HCl\ (g)\ \rightarrow\ NH_4Cl\ (s)}$ \
+Zuur-base reactie, $\mathrm{H^+}$ verplaatst naar $\mathrm{NH_3}$, wordt $\mathrm{NH_4^+}$.
+3. $\mathrm{CH_3COOH\ (l)\ + Na_2CO_3\ (s)\ \rightarrow} $ \
+$\mathrm{\rightarrow 2\ Na^+\ (aq)\ +\ CH_3COO^-\ (aq)\ + HCO_3^{\ -}}$ \
+Zuur-base reactie, $\mathrm{H^+}$ verplaatst naar $\mathrm{CO_3^{\ 2-}}$, wordt $\mathrm{HCO_3^{\ -}}$
 :::
