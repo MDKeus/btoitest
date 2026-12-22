@@ -12,6 +12,9 @@ project:
         - file: content/Introductie3.md
         - file: content/Introductie4.md
     - file: content/Toepassingen.md
+      children:
+        - file: content/Toepassingen1.md
+        - file: content/Toepassingen2.md
     - file: content/Biokatalyse.md
     - file: content/Duurzaamheid.md
     - file: content/Practica.md

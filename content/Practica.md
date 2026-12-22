@@ -73,6 +73,12 @@ ____________________________
 
 ### Verklaring / discussie
 Is je voorspelling uitgekomen of niet? Wat zouden daar redenen voor kunnen zijn? Verklaar aan de hand van de theorie van paragraaf 1 en 2. Als je er zelf niet uit komt, vraag dan je docent om tips. 
+____________________________
+____________________________
+____________________________
 
 ### Conclusie
 Wat is op basis van je onderzoek het antwoord op de onderzoeksvraag?
+____________________________
+____________________________
+____________________________
