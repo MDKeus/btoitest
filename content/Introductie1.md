@@ -152,8 +152,6 @@ Bekijk dan nog eens de uitleg over de [reactiewarmte](#1.1.1).
 ::::
 :::::
 
-(Quizje gemaakt met Claude; prompt: "make a simple multiple choice quiz thing that I can put in the project files and easily call it and change the question and answers" binnen een chat waar ik al een vraag had gesteld over myst syntax)
-
 :::{hint .dropdown} Hint 1.1.3
 Bekijk nog eens de uitleg over [exotherm](#exotherm) en [endotherm](#endotherm).
 :::

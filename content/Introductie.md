@@ -1,9 +1,9 @@
 ---
-title: Introductie
+title: Introductie (voorkennis)
 ---
 # Introductie: het belang van katalysatoren
 
-Deze paragraaf zal voornamelijk gaan over werking van de katalysator, aan de hand van de reactiewarmte en reactiemechanismen. Als je deze onderwerpen al kent zal een groot deel van deze paragraaf dus herhaling zijn. Lees dan toch globaal de tekst en doe de opgaven om dit op te frissen. In de rest van de module wordt namelijk aangenomen dat je de informatie in deze paragraaf goed weet.
+Deze paragraaf zal voornamelijk gaan over werking van de katalysator, aan de hand van de reactiewarmte en reactiemechanismen. Als je in VWO 5 zit zal paragraaf 1.1 misschien grotendeels herhaling zijn, en als je in VWO 6 zit paragraaf 1.2 ook. Lees dan toch globaal de tekst en doe de opgaven om dit op te frissen. In de rest van de module wordt namelijk aangenomen dat je de informatie in deze paragraaf goed weet.
 
 :::{exercise} Startopdracht
 :label: startopdracht1

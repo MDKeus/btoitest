@@ -1,7 +1,8 @@
 // Multiple choice quiz for MyST {anywidget}. Set question/options/answer in the page.
 // "answer" can be the correct option's text (word or sentence) or its number (1 = first).
 
-// maybe remake without ai based on https://www.youtube.com/watch?v=_uGidH28tgA https://mystmd.org/guide/widgets 
+// misschien opnieuw maken zonder AI volgens https://www.youtube.com/watch?v=_uGidH28tgA https://mystmd.org/guide/widgets 
+// nu door Claude laten maken, chat kwijt, prompt: make a simple multiple choice quiz thing that I can put in the project files and easily call it and change the question and answers" binnen een chat waar ik al een vraag had gesteld over myst syntax
 
 const CSS = `
 .q{border:1px solid #8886;border-radius:8px;padding:1em;margin:-1em 0}

@@ -1,0 +1,52 @@
+.numbers {
+font-family: Lucida Console;
+}
+	
+
+.sliders {
+width: 100%; 
+}
+
+.sliderBlack {
+		-webkit-appearance: none;
+		width: 75%;
+		height: 8px;
+		border-radius: 5px;
+		background: #eeeeee;
+		outline: none;
+}
+.sliderBlack::-webkit-slider-thumb {
+		-webkit-appearance: none;
+		appearance: none;
+		width: 15px;
+		height: 15px;
+		border-radius: 50%;
+		background: #000000;
+		cursor: pointer;
+}
+
+.grid-container {
+		display: grid;
+		grid-template-columns: 225px 225px 225px;
+		background-color: #FFFFFF;
+		padding: 0px;
+}
+.grid-item {
+  		padding: 5px;
+		text-align: left;
+		font-family: Lucida Console;
+		font-size: 12px;
+	}
+
+.grid-containerMain {
+		display: grid;
+		grid-template-columns: 650px 400px;
+		background-color: #FFFFFF;
+		padding: 0px;
+}
+.grid-itemMain {
+  		padding: 0px;
+		text-align: left;
+		font-family: Lucida Console;
+		font-size: 12px;
+	}
